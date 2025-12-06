@@ -1,0 +1,5 @@
+{
+  "name": "Copy of MagicEraser AI",
+  "description": "一个由 Gemini 2.5 Flash 提供支持的智能物体消除工具。上传图片，涂抹瑕疵或物体，看着它们消失。",
+  "requestFramePermissions": []
+}
